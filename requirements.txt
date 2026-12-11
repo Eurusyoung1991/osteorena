@@ -1,0 +1,10 @@
+joblib==1.5.3
+numpy==2.2.6
+pandas==2.2.2
+Pillow==12.1.1
+PyYAML==6.0.3
+scikit-learn==1.5.1
+scipy==1.14.0
+torch==2.7.1
+torchvision==0.22.1
+tqdm==4.66.4

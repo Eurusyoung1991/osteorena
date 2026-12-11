@@ -1,0 +1,10 @@
+# Track only the reviewed source files for the first release.
+*
+!/.gitignore
+!/requirements.txt
+!/runtime/
+!/runtime/__init__.py
+!/runtime/bmd_pipeline.py
+!/scripts/
+!/scripts/predict.py
+!/scripts/validate_external.py
