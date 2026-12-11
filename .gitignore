@@ -1,6 +1,7 @@
 # Track only the reviewed source files for the first release.
 *
 !/.gitignore
+!/README.md
 !/requirements.txt
 !/runtime/
 !/runtime/__init__.py
